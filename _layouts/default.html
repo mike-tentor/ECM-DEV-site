@@ -14,12 +14,13 @@
     <a class="brand" href="{{ '/' | relative_url }}"><img src="{{ '/assets/images/east-county-media-logo.png' | relative_url }}" alt="East County Media"></a>
     <div class="brand-copy"><strong>News. Safety. Community.</strong><span>Informing and connecting East County since 2018.</span></div>
   </div>
+  {% assign nav_prefix = '' %}{% unless page.url == '/' %}{% assign nav_prefix = '../' %}{% endunless %}
   <nav class="site-nav" aria-label="Main navigation"><div class="container nav-inner">
-    <a class="nav-home" href="{{ '/' | relative_url }}">⌂ <span>Home</span></a>
-    <a href="{{ '/about-us/' | relative_url }}">About / Contact</a>
-    <a href="{{ '/projects/' | relative_url }}">Projects</a>
-    <a href="{{ '/events/' | relative_url }}">Events</a>
-    <a class="nav-cta" href="{{ '/donate/' | relative_url }}">Donate <span>→</span></a>
+    <a class="nav-home" href="{{ nav_prefix }}">⌂ <span>Home</span></a>
+    <a href="{{ nav_prefix }}about-us/">About / Contact</a>
+    <a href="{{ nav_prefix }}projects/">Projects</a>
+    <a href="{{ nav_prefix }}events/">Events</a>
+    <a class="nav-cta" href="{{ nav_prefix }}donate/">Donate <span>→</span></a>
   </div></nav>
 </header>
 <main id="main-content" class="container page-content">{{ content }}</main>
