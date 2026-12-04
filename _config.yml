@@ -2,6 +2,6 @@ title: East County Media
 description: Create and support independent, public interest news, emergency alerts, and events to inform inland San Diego County
 url: ""
 baseurl: ""
-theme: minima
+theme: jekyll-theme-cayman
 plugins:
   - jekyll-seo-tag
