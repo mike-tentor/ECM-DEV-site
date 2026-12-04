@@ -1,2 +1,28 @@
 <!doctype html>
-<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>{% if page.title %}{{ page.title }} | {% endif %}{{ site.title }}</title><meta name="description" content="{{ page.description | default: site.description | escape }}"><link rel="stylesheet" href="{{ '/assets/css/site.css' | relative_url }}"><style>body{background:#f7f5f0;color:#17243a}.page-content{max-width:1100px}.site-header{border-top:5px solid #159957}.site-nav{background:#159957}.nav-inner a{color:#fff}.nav-inner a:hover{background:#0e7040}.nav-inner .nav-cta{background:#ffd866;color:#17243a}.button{background:#159957}.button:hover{background:#0e7040;color:#fff}.site-footer{background:#159957}.card{box-shadow:0 2px 6px rgba(23,36,58,.08)}h1,h2,h3{color:#17324d}</style></head><body><a class="skip-link" href="#main-content">Skip to content</a><header class="site-header"><div class="container branding"><a class="brand" href="{{ '/' | relative_url }}"><img src="{{ '/assets/images/east-county-media-logo.png' | relative_url }}" alt="East County Media"></a><p>{{ site.description }}</p></div><nav class="site-nav" aria-label="Main navigation"><div class="container nav-inner"><a href="{{ '/' | relative_url }}">Home</a><a href="{{ '/about-us/' | relative_url }}">About / Contact</a><a href="{{ '/projects/' | relative_url }}">Projects</a><a href="{{ '/events/' | relative_url }}">Events</a><a class="nav-cta" href="{{ '/donate/' | relative_url }}">Donate</a></div></nav></header><main id="main-content" class="container page-content">{{ content }}</main><footer class="site-footer"><div class="container"><p><strong>East County Media</strong> is a 501(c)(3) nonprofit charitable organization.</p><p>Federal tax ID: 83-1108634 · <a href="mailto:info@eastcountymedia.org">info@eastcountymedia.org</a> · (619) 698-7617</p></div></footer></body></html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{% if page.title %}{{ page.title }} | {% endif %}{{ site.title }}</title>
+<meta name="description" content="{{ page.description | default: site.description | escape }}">
+<link rel="stylesheet" href="{{ '/assets/css/site.css' | relative_url }}">
+</head>
+<body>
+<a class="skip-link" href="#main-content">Skip to content</a>
+<header class="site-header">
+  <div class="topline"><div class="container topline-inner"><span>Independent public-interest media for inland San Diego County</span><a href="mailto:info@eastcountymedia.org">info@eastcountymedia.org</a></div></div>
+  <div class="container branding">
+    <a class="brand" href="{{ '/' | relative_url }}"><img src="{{ '/assets/images/east-county-media-logo.png' | relative_url }}" alt="East County Media"></a>
+    <div class="brand-copy"><strong>News. Safety. Community.</strong><span>Informing and connecting East County since 2018.</span></div>
+  </div>
+  <nav class="site-nav" aria-label="Main navigation"><div class="container nav-inner">
+    <a class="nav-home" href="{{ '/' | relative_url }}">⌂ <span>Home</span></a>
+    <a href="{{ '/about-us/' | relative_url }}">About / Contact</a>
+    <a href="{{ '/projects/' | relative_url }}">Projects</a>
+    <a href="{{ '/events/' | relative_url }}">Events</a>
+    <a class="nav-cta" href="{{ '/donate/' | relative_url }}">Donate <span>→</span></a>
+  </div></nav>
+</header>
+<main id="main-content" class="container page-content">{{ content }}</main>
+<footer class="site-footer"><div class="container footer-grid"><div><img src="{{ '/assets/images/east-county-media-logo.png' | relative_url }}" alt="East County Media"><p>East County Media is a 501(c)(3) nonprofit charitable organization supporting independent local information.</p></div><div><h3>Explore</h3><a href="{{ '/projects/' | relative_url }}">Our projects</a><a href="{{ '/events/' | relative_url }}">Community events</a><a href="{{ '/donate/' | relative_url }}">Support our work</a></div><div><h3>Contact</h3><p>4438 Hideaway Place<br>La Mesa, CA 91941</p><a href="mailto:info@eastcountymedia.org">info@eastcountymedia.org</a><p>(619) 698-7617</p></div></div><div class="container footer-bottom">Federal tax ID: 83-1108634 <span>·</span> © East County Media</div></footer>
+</body>
+</html>
