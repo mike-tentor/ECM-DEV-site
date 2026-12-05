@@ -1,0 +1,29 @@
+name: General support
+description: Ask a question or share a suggestion about the site.
+title: "[Support]: "
+labels:
+  - support
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Please do not post passwords, payment information, private contact details, or other sensitive information in a public issue. For private matters, use the contact information on the About / Contact page.
+  - type: textarea
+    id: request
+    attributes:
+      label: How can we help?
+      description: Describe your question, request, or suggestion.
+      placeholder: Tell us what you need help with.
+    validations:
+      required: true
+  - type: input
+    id: page
+    attributes:
+      label: Related page or URL
+      description: If this concerns a particular page, include its full URL.
+      placeholder: https://mike-tentor.github.io/ECM-DEV-site/
+  - type: textarea
+    id: details
+    attributes:
+      label: Additional details
+      description: Add any other context that may help us respond.

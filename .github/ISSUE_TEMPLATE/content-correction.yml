@@ -1,0 +1,53 @@
+name: Content correction
+description: Suggest a factual, spelling, link, or image correction.
+title: "[Correction]: "
+labels:
+  - content
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thank you for helping keep East County Media information accurate. Please do not include private or confidential information in a public issue.
+  - type: checkboxes
+    id: searched
+    attributes:
+      label: Before submitting
+      options:
+        - label: I searched existing issues and did not find a duplicate.
+          required: true
+  - type: input
+    id: page
+    attributes:
+      label: Page or URL
+      description: Which page contains the item to correct?
+      placeholder: https://mike-tentor.github.io/ECM-DEV-site/
+    validations:
+      required: true
+  - type: textarea
+    id: correction
+    attributes:
+      label: What should be corrected?
+      description: Tell us what is currently shown and, when possible, provide the corrected information or a reliable source.
+      placeholder: |
+        Current information:
+        Suggested correction:
+        Source:
+    validations:
+      required: true
+  - type: dropdown
+    id: category
+    attributes:
+      label: Type of correction
+      options:
+        - Factual information
+        - Spelling or grammar
+        - Broken or incorrect link
+        - Image or caption
+        - Other
+    validations:
+      required: true
+  - type: textarea
+    id: notes
+    attributes:
+      label: Additional details
+      description: Add any context that will help us review the correction.

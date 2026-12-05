@@ -1,0 +1,52 @@
+name: Bug report
+description: Report a problem with the ECM-DEV site.
+title: "[Bug]: "
+labels:
+  - bug
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for helping improve the ECM-DEV site. Please avoid including private or sensitive information in a public issue.
+  - type: checkboxes
+    id: searched
+    attributes:
+      label: Before submitting
+      options:
+        - label: I searched existing issues and did not find a duplicate.
+          required: true
+  - type: textarea
+    id: problem
+    attributes:
+      label: What happened?
+      description: Describe the problem and what you expected to happen.
+      placeholder: Tell us what went wrong and what you expected to see.
+    validations:
+      required: true
+  - type: input
+    id: page
+    attributes:
+      label: Page or URL
+      description: Which page is affected? Please include the full URL if possible.
+      placeholder: https://mike-tentor.github.io/ECM-DEV-site/
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      description: List the steps that consistently show the problem.
+      placeholder: |
+        1. Open ...
+        2. Select ...
+        3. See ...
+  - type: input
+    id: browser
+    attributes:
+      label: Browser and device
+      placeholder: Chrome 131 on Windows 11
+  - type: textarea
+    id: evidence
+    attributes:
+      label: Screenshots or additional details
+      description: Drag screenshots here if they help explain the problem. Do not include private information.
